@@ -1,0 +1,8 @@
+{
+  "name": "Conversor MP4 a MP3 Ultra",
+  "description": "Conversor premium de MP4 para MP3 de alta velocidade com suporte a conversão em lote, áudio mono/estéreo e relógio digital integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
